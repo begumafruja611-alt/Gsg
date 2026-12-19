@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.Shop" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+    </style>
+    <style name="Theme.Splash" parent="Theme.Shop">
+        <item name="android:windowBackground">@drawable/splash_bg</item>
+    </style>
+</resources>
